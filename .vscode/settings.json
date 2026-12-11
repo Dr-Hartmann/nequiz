@@ -1,0 +1,21 @@
+{
+  "editor.formatOnSave": true,
+  "[markdown]": {
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "editor.unicodeHighlight.invisibleCharacters": false,
+    "diffEditor.ignoreTrimWhitespace": false,
+    "editor.wordWrap": "on",
+    "editor.quickSuggestions": {
+      "comments": "off",
+      "strings": "off",
+      "other": "off"
+    }
+  },
+  "files.associations": {
+    "LICENSE": "license",
+    "LICENSE.*": "license"
+  },
+  "[license]": {
+    "editor.formatOnSave": false
+  }
+}
